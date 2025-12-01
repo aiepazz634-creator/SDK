@@ -2,7 +2,7 @@
   "backend_name": "ZenaQuantum-SDK",
   "backend_version": "0.1.0",
   "n_qubits": 5,
-  "basis_gates": ["id", "rz", "sx", "x", "cx", "h", "t", "tdg"],
+  "basis_gates": ["id", "rz", "sx", "x","y","z", "cx", "h", "t", "tdg","swap","cy","cz"],
   "coupling_map": [[0,1], [1,2], [2,3], [3,4], [0,2]],
   "meas_map": [[0],[1],[2],[3],[4]],
   "gate_fidelities": {

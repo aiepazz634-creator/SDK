@@ -261,6 +261,9 @@ def generate_code(gate_history, num_qubits):
     return code
 
 def main():
+    print("Debugger starting...")
+    # import pdb; pdb.set_trace()
+
     st.set_page_config(
         page_title="ZenaQuantum - Quantum Circuit Builder",
         page_icon="⚛️",
